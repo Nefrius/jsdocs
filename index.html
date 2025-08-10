@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Javascript Doc</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="body">
+    <nav>
+      <ul>
+        <h4>JavaScript Beginning Lessons</h4>
+        <li><a href="index.html">JavaScript Basic Topics</a></li>
+      </ul>
+    </nav>
+
+    <div class="content">
+      <div class="output1">
+        <div class="output1-header">
+          <h3>Number And NaN</h3>
+          <h4 class="output-text">
+            Numbers in JavaScript are a primitive data <br />
+            type that represents both integers and floating-point values:
+          </h4>
+        </div>
+        <h3 id="outputText" class="output-text">
+          JavaScript has a single number type (IEEE‑754 double). NaN means
+          “Not‑a‑Number” from invalid math (e.g., Number('x'), 0/0). NaN is type
+          number but not equal to itself; use Number.isNaN(value) to check.
+        </h3>
+      </div>
+
+      <div class="output2">
+        <div class="output2-header">
+          <h3>Strings And Boolean</h3>
+          <h4 class="output-text">
+            Strings represent text values and Booleans <br />
+            represent logical true/false states:
+          </h4>
+        </div>
+        <h3 id="outputText2" class="output-text"></h3>
+      </div>
+
+      <div class="output3">
+        <div class="output3-header">
+          <h3>Null And Undefined</h3>
+          <h4 class="output-text">
+            Two special values that indicate absence or <br />
+            missing/unknown data in different ways:
+          </h4>
+        </div>
+        <h3 id="outputText3" class="output-text"></h3>
+      </div>
+
+      <div class="output4">
+        <div class="output4-header">
+          <h3>Object And Array</h3>
+          <h4 class="output-text">
+            Core reference types for structured objects <br />
+            and ordered collections of values:
+          </h4>
+        </div>
+        <h3 id="outputText4" class="output-text"></h3>
+      </div>
+
+      <div class="output5">
+        <div class="output5-header">
+          <h3>Array</h3>
+          <h4 class="output-text">
+            Arrays are ordered collections of values, <br />
+            allowing for easy access and manipulation:
+          </h4>
+        </div>
+        <h3 id="outputText5" class="output-text"></h3>
+      </div>
+
+      <div class="output6">
+        <div class="output6-header">
+          <h3>Array And Table</h3>
+          <h4 class="output-text">
+            Arrays can be used to create tables by organizing data into rows and
+            columns:
+          </h4>
+        </div>
+        <h3 id="outputText6" class="output-text"></h3>
+      </div>
+
+      <div class="output7">
+        <div class="output7-header">
+          <h3>Console Error Messages</h3>
+          <h4 class="output-text">
+            Common error messages you might encounter in the console:
+          </h4>
+        </div>
+        <h3 id="outputText7" class="output-text"></h3>
+        <button id="errorButton" onclick="handleButtonClick()">
+          Show Error Messages
+        </button>
+      </div>
+
+      <div class="output8">
+        <div class="output8-header">
+          <h3>Web Notifications</h3>
+          <h4 class="output-text">
+            Web notifications are used to display messages to the user:
+          </h4>
+        </div>
+        <h3 id="outputText8" class="output-text"></h3>
+        <button id="logButton" onclick="handleLogButtonClick()">
+          Log Notification
+        </button>
+      </div>
+
+    </div>
+  </body>
+
+  <script src="app.js"></script>
+</html>
